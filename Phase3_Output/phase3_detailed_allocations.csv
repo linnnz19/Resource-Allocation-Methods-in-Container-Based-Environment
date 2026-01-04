@@ -1,0 +1,201 @@
+Time_Window,Service_ID,Service_Name,Greedy_Node,Greedy_Overloaded,MOMA_Node,MOMA_Overloaded
+0,ms_1,Web Frontend,C1_N1_PC,False,C1_N2_Ra,False
+0,ms_2,Mobile API Gateway,C2_N1_PC,False,C1_N1_PC,False
+0,ms_3,User Service,C3_N1_PC,False,C1_N1_PC,False
+0,ms_4,Order Service,C1_N1_PC,False,C3_N2_Je,False
+0,ms_5,Payment Service,C2_N1_PC,False,C3_N1_PC,False
+0,ms_6,Inventory Service,C3_N1_PC,False,C1_N1_PC,False
+0,ms_7,PostgreSQL Database,C1_N1_PC,False,C3_N1_PC,False
+0,ms_8,Redis Cache,C1_N2_Ra,False,C1_N1_PC,False
+0,ms_9,Recommendation Engine,C2_N1_PC,False,C2_N1_PC,False
+0,ms_10,RabbitMQ Message Queue,C2_N2_Ra,False,C2_N1_PC,False
+5,ms_1,Web Frontend,C2_N1_PC,False,C2_N2_Ra,False
+5,ms_2,Mobile API Gateway,C1_N1_PC,False,C2_N1_PC,False
+5,ms_3,User Service,C3_N1_PC,False,C2_N1_PC,False
+5,ms_4,Order Service,C1_N1_PC,False,C3_N2_Je,False
+5,ms_5,Payment Service,C2_N1_PC,False,C1_N1_PC,False
+5,ms_6,Inventory Service,C1_N1_PC,False,C2_N1_PC,False
+5,ms_7,PostgreSQL Database,C3_N1_PC,False,C1_N1_PC,False
+5,ms_8,Redis Cache,C2_N2_Ra,False,C2_N1_PC,False
+5,ms_9,Recommendation Engine,C2_N1_PC,False,C3_N1_PC,False
+5,ms_10,RabbitMQ Message Queue,C1_N2_Ra,False,C3_N1_PC,False
+10,ms_1,Web Frontend,C2_N1_PC,False,C2_N2_Ra,False
+10,ms_2,Mobile API Gateway,C1_N1_PC,False,C2_N1_PC,False
+10,ms_3,User Service,C3_N1_PC,False,C2_N1_PC,False
+10,ms_4,Order Service,C1_N1_PC,False,C1_N2_Ra,False
+10,ms_5,Payment Service,C2_N1_PC,False,C1_N1_PC,False
+10,ms_6,Inventory Service,C3_N1_PC,False,C2_N1_PC,False
+10,ms_7,PostgreSQL Database,C1_N1_PC,False,C1_N1_PC,False
+10,ms_8,Redis Cache,C1_N2_Ra,False,C2_N1_PC,False
+10,ms_9,Recommendation Engine,C2_N1_PC,False,C3_N1_PC,False
+10,ms_10,RabbitMQ Message Queue,C3_N1_PC,False,C3_N1_PC,False
+15,ms_1,Web Frontend,C3_N1_PC,True,C2_N2_Ra,False
+15,ms_2,Mobile API Gateway,C1_N1_PC,True,C2_N1_PC,False
+15,ms_3,User Service,C2_N1_PC,True,C2_N1_PC,False
+15,ms_4,Order Service,C1_N1_PC,True,C3_N2_Je,False
+15,ms_5,Payment Service,C3_N1_PC,True,C1_N1_PC,False
+15,ms_6,Inventory Service,C2_N1_PC,True,C2_N1_PC,False
+15,ms_7,PostgreSQL Database,C1_N1_PC,True,C1_N1_PC,False
+15,ms_8,Redis Cache,C2_N2_Ra,True,C2_N1_PC,False
+15,ms_9,Recommendation Engine,C3_N1_PC,True,C3_N1_PC,False
+15,ms_10,RabbitMQ Message Queue,C1_N2_Ra,True,C3_N1_PC,False
+20,ms_1,Web Frontend,C1_N1_PC,True,C2_N1_PC,False
+20,ms_2,Mobile API Gateway,C2_N1_PC,True,C3_N2_Je,False
+20,ms_3,User Service,C3_N1_PC,True,C2_N2_Ra,False
+20,ms_4,Order Service,C2_N2_Ra,True,C2_N1_PC,False
+20,ms_5,Payment Service,C1_N1_PC,True,C2_N1_PC,False
+20,ms_6,Inventory Service,C2_N1_PC,True,C3_N1_PC,False
+20,ms_7,PostgreSQL Database,C3_N1_PC,True,C3_N1_PC,False
+20,ms_8,Redis Cache,C1_N1_PC,True,C2_N1_PC,False
+20,ms_9,Recommendation Engine,C2_N1_PC,True,C1_N1_PC,False
+20,ms_10,RabbitMQ Message Queue,C1_N2_Ra,True,C1_N1_PC,False
+25,ms_1,Web Frontend,C3_N1_PC,False,C3_N1_PC,False
+25,ms_2,Mobile API Gateway,C2_N1_PC,False,C3_N1_PC,False
+25,ms_3,User Service,C1_N1_PC,False,C3_N2_Je,False
+25,ms_4,Order Service,C2_N1_PC,False,C2_N1_PC,False
+25,ms_5,Payment Service,C3_N1_PC,False,C1_N1_PC,False
+25,ms_6,Inventory Service,C3_N2_Je,False,C3_N1_PC,False
+25,ms_7,PostgreSQL Database,C1_N1_PC,False,C1_N1_PC,False
+25,ms_8,Redis Cache,C2_N2_Ra,False,C3_N1_PC,False
+25,ms_9,Recommendation Engine,C2_N1_PC,False,C2_N1_PC,False
+25,ms_10,RabbitMQ Message Queue,C3_N1_PC,False,C2_N2_Ra,False
+30,ms_1,Web Frontend,C2_N1_PC,True,C2_N2_Ra,False
+30,ms_2,Mobile API Gateway,C3_N1_PC,True,C2_N1_PC,False
+30,ms_3,User Service,C1_N1_PC,True,C2_N1_PC,False
+30,ms_4,Order Service,C3_N2_Je,True,C3_N2_Je,False
+30,ms_5,Payment Service,C2_N1_PC,True,C2_N1_PC,False
+30,ms_6,Inventory Service,C3_N1_PC,True,C1_N1_PC,False
+30,ms_7,PostgreSQL Database,C1_N1_PC,True,C1_N1_PC,False
+30,ms_8,Redis Cache,C2_N2_Ra,True,C2_N1_PC,False
+30,ms_9,Recommendation Engine,C2_N1_PC,True,C3_N1_PC,False
+30,ms_10,RabbitMQ Message Queue,C1_N2_Ra,True,C3_N1_PC,False
+35,ms_1,Web Frontend,C3_N1_PC,True,C2_N1_PC,False
+35,ms_2,Mobile API Gateway,C1_N1_PC,True,C2_N1_PC,False
+35,ms_3,User Service,C2_N1_PC,True,C3_N2_Je,False
+35,ms_4,Order Service,C3_N2_Je,True,C2_N2_Ra,False
+35,ms_5,Payment Service,C3_N1_PC,True,C2_N1_PC,False
+35,ms_6,Inventory Service,C1_N1_PC,True,C3_N1_PC,False
+35,ms_7,PostgreSQL Database,C2_N1_PC,True,C3_N1_PC,False
+35,ms_8,Redis Cache,C2_N2_Ra,True,C2_N1_PC,False
+35,ms_9,Recommendation Engine,C2_N1_PC,True,C1_N1_PC,False
+35,ms_10,RabbitMQ Message Queue,C1_N1_PC,True,C3_N1_PC,False
+40,ms_1,Web Frontend,C1_N1_PC,False,C3_N1_PC,False
+40,ms_2,Mobile API Gateway,C3_N1_PC,False,C3_N1_PC,False
+40,ms_3,User Service,C3_N2_Je,False,C3_N2_Je,False
+40,ms_4,Order Service,C1_N1_PC,False,C2_N2_Ra,False
+40,ms_5,Payment Service,C2_N2_Ra,False,C1_N1_PC,False
+40,ms_6,Inventory Service,C2_N1_PC,False,C3_N1_PC,False
+40,ms_7,PostgreSQL Database,C3_N1_PC,False,C1_N1_PC,False
+40,ms_8,Redis Cache,C1_N2_Ra,False,C3_N1_PC,False
+40,ms_9,Recommendation Engine,C1_N1_PC,False,C2_N1_PC,False
+40,ms_10,RabbitMQ Message Queue,C2_N1_PC,False,C1_N2_Ra,False
+45,ms_1,Web Frontend,C1_N1_PC,True,C2_N2_Ra,False
+45,ms_2,Mobile API Gateway,C3_N2_Je,True,C1_N1_PC,False
+45,ms_3,User Service,C3_N1_PC,True,C3_N2_Je,False
+45,ms_4,Order Service,C1_N1_PC,True,C1_N2_Ra,False
+45,ms_5,Payment Service,C2_N1_PC,True,C1_N1_PC,False
+45,ms_6,Inventory Service,C3_N1_PC,True,C3_N1_PC,False
+45,ms_7,PostgreSQL Database,C1_N1_PC,True,C3_N1_PC,False
+45,ms_8,Redis Cache,C1_N2_Ra,True,C1_N1_PC,False
+45,ms_9,Recommendation Engine,C1_N1_PC,True,C2_N1_PC,False
+45,ms_10,RabbitMQ Message Queue,C2_N2_Ra,True,C1_N1_PC,False
+50,ms_1,Web Frontend,C3_N1_PC,True,C3_N1_PC,False
+50,ms_2,Mobile API Gateway,C1_N1_PC,True,C2_N2_Ra,False
+50,ms_3,User Service,C3_N1_PC,True,C3_N1_PC,False
+50,ms_4,Order Service,C1_N1_PC,True,C3_N2_Je,False
+50,ms_5,Payment Service,C2_N1_PC,True,C3_N1_PC,False
+50,ms_6,Inventory Service,C1_N1_PC,True,C1_N1_PC,False
+50,ms_7,PostgreSQL Database,C3_N1_PC,True,C1_N1_PC,False
+50,ms_8,Redis Cache,C3_N2_Je,True,C3_N1_PC,False
+50,ms_9,Recommendation Engine,C3_N1_PC,True,C2_N1_PC,False
+50,ms_10,RabbitMQ Message Queue,C2_N2_Ra,True,C1_N2_Ra,False
+55,ms_1,Web Frontend,C3_N1_PC,True,C3_N2_Je,False
+55,ms_2,Mobile API Gateway,C3_N1_PC,True,C2_N2_Ra,False
+55,ms_3,User Service,C1_N1_PC,True,C2_N1_PC,False
+55,ms_4,Order Service,C2_N1_PC,True,C2_N1_PC,False
+55,ms_5,Payment Service,C3_N1_PC,True,C3_N1_PC,False
+55,ms_6,Inventory Service,C2_N1_PC,True,C1_N1_PC,False
+55,ms_7,PostgreSQL Database,C1_N1_PC,True,C1_N1_PC,False
+55,ms_8,Redis Cache,C3_N2_Je,True,C2_N1_PC,False
+55,ms_9,Recommendation Engine,C3_N1_PC,True,C3_N1_PC,False
+55,ms_10,RabbitMQ Message Queue,C2_N2_Ra,True,C1_N2_Ra,False
+60,ms_1,Web Frontend,C3_N1_PC,True,C2_N2_Ra,False
+60,ms_2,Mobile API Gateway,C3_N1_PC,True,C3_N1_PC,False
+60,ms_3,User Service,C2_N1_PC,True,C2_N1_PC,False
+60,ms_4,Order Service,C1_N1_PC,True,C3_N1_PC,False
+60,ms_5,Payment Service,C3_N1_PC,True,C3_N1_PC,False
+60,ms_6,Inventory Service,C1_N1_PC,True,C1_N1_PC,False
+60,ms_7,PostgreSQL Database,C2_N1_PC,True,C1_N1_PC,False
+60,ms_8,Redis Cache,C2_N2_Ra,True,C3_N2_Je,False
+60,ms_9,Recommendation Engine,C2_N1_PC,True,C2_N1_PC,False
+60,ms_10,RabbitMQ Message Queue,C3_N1_PC,True,C3_N1_PC,False
+65,ms_1,Web Frontend,C3_N1_PC,True,C1_N1_PC,False
+65,ms_2,Mobile API Gateway,C3_N1_PC,True,C3_N2_Je,False
+65,ms_3,User Service,C1_N1_PC,True,C1_N1_PC,False
+65,ms_4,Order Service,C2_N1_PC,True,C2_N1_PC,False
+65,ms_5,Payment Service,C3_N1_PC,True,C3_N1_PC,False
+65,ms_6,Inventory Service,C2_N1_PC,True,C3_N1_PC,False
+65,ms_7,PostgreSQL Database,C1_N1_PC,True,C3_N1_PC,False
+65,ms_8,Redis Cache,C3_N2_Je,True,C1_N2_Ra,False
+65,ms_9,Recommendation Engine,C3_N1_PC,True,C2_N1_PC,False
+65,ms_10,RabbitMQ Message Queue,C2_N1_PC,True,C1_N1_PC,False
+70,ms_1,Web Frontend,C3_N1_PC,True,C2_N2_Ra,False
+70,ms_2,Mobile API Gateway,C3_N1_PC,True,C1_N2_Ra,False
+70,ms_3,User Service,C2_N1_PC,True,C3_N1_PC,False
+70,ms_4,Order Service,C1_N1_PC,True,C3_N2_Je,False
+70,ms_5,Payment Service,C3_N1_PC,True,C2_N1_PC,False
+70,ms_6,Inventory Service,C2_N1_PC,True,C2_N1_PC,False
+70,ms_7,PostgreSQL Database,C1_N1_PC,True,C1_N1_PC,False
+70,ms_8,Redis Cache,C3_N2_Je,True,C3_N1_PC,False
+70,ms_9,Recommendation Engine,C3_N1_PC,True,C3_N1_PC,False
+70,ms_10,RabbitMQ Message Queue,C2_N2_Ra,True,C1_N1_PC,False
+75,ms_1,Web Frontend,C3_N1_PC,True,C3_N2_Je,False
+75,ms_2,Mobile API Gateway,C3_N1_PC,True,C3_N1_PC,False
+75,ms_3,User Service,C2_N1_PC,True,C3_N1_PC,False
+75,ms_4,Order Service,C1_N1_PC,True,C2_N2_Ra,False
+75,ms_5,Payment Service,C3_N1_PC,True,C3_N1_PC,False
+75,ms_6,Inventory Service,C1_N1_PC,True,C1_N1_PC,False
+75,ms_7,PostgreSQL Database,C2_N1_PC,True,C1_N1_PC,False
+75,ms_8,Redis Cache,C2_N2_Ra,True,C3_N1_PC,False
+75,ms_9,Recommendation Engine,C3_N1_PC,True,C2_N1_PC,False
+75,ms_10,RabbitMQ Message Queue,C3_N2_Je,True,C2_N1_PC,False
+80,ms_1,Web Frontend,C3_N1_PC,True,C3_N2_Je,False
+80,ms_2,Mobile API Gateway,C3_N1_PC,True,C2_N1_PC,False
+80,ms_3,User Service,C2_N1_PC,True,C2_N2_Ra,False
+80,ms_4,Order Service,C1_N1_PC,True,C1_N1_PC,False
+80,ms_5,Payment Service,C3_N1_PC,True,C3_N1_PC,False
+80,ms_6,Inventory Service,C2_N1_PC,True,C2_N1_PC,False
+80,ms_7,PostgreSQL Database,C1_N1_PC,True,C1_N1_PC,False
+80,ms_8,Redis Cache,C2_N2_Ra,True,C2_N1_PC,False
+80,ms_9,Recommendation Engine,C3_N1_PC,True,C3_N1_PC,False
+80,ms_10,RabbitMQ Message Queue,C3_N2_Je,True,C1_N2_Ra,False
+85,ms_1,Web Frontend,C3_N1_PC,True,C3_N2_Je,False
+85,ms_2,Mobile API Gateway,C2_N1_PC,True,C3_N1_PC,False
+85,ms_3,User Service,C3_N1_PC,True,C3_N1_PC,False
+85,ms_4,Order Service,C2_N1_PC,True,C2_N2_Ra,False
+85,ms_5,Payment Service,C1_N1_PC,True,C1_N1_PC,False
+85,ms_6,Inventory Service,C3_N1_PC,True,C3_N1_PC,False
+85,ms_7,PostgreSQL Database,C2_N1_PC,True,C2_N1_PC,False
+85,ms_8,Redis Cache,C3_N2_Je,True,C3_N1_PC,False
+85,ms_9,Recommendation Engine,C2_N1_PC,True,C2_N1_PC,False
+85,ms_10,RabbitMQ Message Queue,C1_N2_Ra,True,C1_N2_Ra,False
+90,ms_1,Web Frontend,C3_N1_PC,True,C3_N1_PC,False
+90,ms_2,Mobile API Gateway,C2_N1_PC,True,C3_N1_PC,False
+90,ms_3,User Service,C3_N1_PC,True,C3_N1_PC,False
+90,ms_4,Order Service,C2_N1_PC,True,C3_N2_Je,False
+90,ms_5,Payment Service,C1_N1_PC,True,C2_N1_PC,False
+90,ms_6,Inventory Service,C2_N1_PC,True,C3_N1_PC,False
+90,ms_7,PostgreSQL Database,C3_N1_PC,True,C1_N1_PC,False
+90,ms_8,Redis Cache,C3_N2_Je,True,C3_N1_PC,False
+90,ms_9,Recommendation Engine,C2_N1_PC,True,C2_N1_PC,False
+90,ms_10,RabbitMQ Message Queue,C1_N2_Ra,True,C1_N1_PC,False
+95,ms_1,Web Frontend,C2_N1_PC,True,C1_N2_Ra,False
+95,ms_2,Mobile API Gateway,C1_N1_PC,True,C1_N1_PC,False
+95,ms_3,User Service,C3_N1_PC,True,C1_N1_PC,False
+95,ms_4,Order Service,C1_N1_PC,True,C1_N1_PC,False
+95,ms_5,Payment Service,C2_N1_PC,True,C3_N1_PC,False
+95,ms_6,Inventory Service,C3_N1_PC,True,C2_N1_PC,False
+95,ms_7,PostgreSQL Database,C1_N1_PC,True,C3_N1_PC,False
+95,ms_8,Redis Cache,C2_N2_Ra,True,C1_N1_PC,False
+95,ms_9,Recommendation Engine,C2_N1_PC,True,C2_N1_PC,False
+95,ms_10,RabbitMQ Message Queue,C1_N2_Ra,True,C2_N2_Ra,False

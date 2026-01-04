@@ -1,0 +1,11 @@
+service_id,service_name,service_type,cpu_required,memory_required,bandwidth_required
+ms_1,Web Frontend,frontend,0.87,1.45,41.96
+ms_2,Mobile API Gateway,frontend,0.93,0.79,38.36
+ms_3,User Service,backend,1.88,1.24,54.76
+ms_4,Order Service,backend,1.39,1.09,46.27
+ms_5,Payment Service,backend,2.46,2.54,33.7
+ms_6,Inventory Service,backend,2.12,2.54,54.69
+ms_7,PostgreSQL Database,database,1.45,5.61,88.22
+ms_8,Redis Cache,cache,0.53,2.28,120.3
+ms_9,Recommendation Engine,ml_inference,3.34,3.52,29.51
+ms_10,RabbitMQ Message Queue,message_queue,0.89,2.41,51.0
