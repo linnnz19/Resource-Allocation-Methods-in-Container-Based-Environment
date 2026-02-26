@@ -1,4 +1,5 @@
 # To run: python phase2_microservice_sim.py -i device_spec.cfg
+# GIT TEST
 
 import numpy as np
 import pandas as pd

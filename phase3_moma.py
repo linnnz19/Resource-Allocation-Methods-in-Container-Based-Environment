@@ -8,16 +8,19 @@ import pandas as pd
 import matplotlib.pyplot as plt
 from multiprocessing import Pool
 import random
+import time
 
 from MomaIndividual import MomaIndividual, Worker
 from MomaPopulation import MomaPopulation
+
+start_time = time.time()
 
 # ---------------------------------------------------------
 # Config Loader
 # ---------------------------------------------------------
 class MomaConfig:
     def __init__(self, filename):
-        with open(filename, 'r') as f:
+        with open(filename, 'r', encoding='utf-8') as f:
             yml = yaml.safe_load(f)
         self.dev_specs = yml.get('DeviceSpecs', {})
         self.sim = yml.get('Simulation', {})
@@ -460,3 +463,6 @@ if __name__ == "__main__":
     print("  - phase3_node_load_details.csv (CPU & Memory Loads)")
     
     plot_results(res_df)
+    
+    print("="*70)
+    print("Genetic Algorithm Run Time Costs: %s seconds" % (time.time() - start_time))
