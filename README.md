@@ -13,7 +13,20 @@ The algorithm is designed to balance multiple conflicting objectives while stric
 ---
 
 ## System Architecture & Data Pipeline
-*(Note: Please add a brief text description of your flowchart and data pipeline details here, as mentioned in your presentation.)*
+Our system architecture consists of a three-phase automated data pipeline that simulates a realistic edge-cloud environment:
+
+1.  **Phase 1: Heterogeneous Cluster Simulation (`phase1_cluster_sim.py`)**
+    *   Simulates a heterogeneous computing environment (PCs, Raspberry Pis, Jetson Nanos) utilizing configurations from `device_spec.cfg`.
+    *   Generates dynamic, time-series node-level resource monitoring data (CPU, Memory, Bandwidth) similar to Grafana metrics.
+    *   Constructs an inter-node network topology matrix defining realistic network latencies based on device tiers.
+
+2.  **Phase 2: Microservice Modeling (`phase2_microservice_sim.py`)**
+    *   Generates a suite of microservices (e.g., Web Frontend, Database, ML Inference) with distinct CPU, Memory, and Bandwidth requirements.
+    *   Builds a service interaction matrix that defines the communication frequencies and bandwidth costs between dependent microservices.
+
+3.  **Phase 3: Dynamic Allocation Optimization**
+    *   The MOMA engine ingests the environment and microservice CSV data from Phase 1 and 2.
+    *   It slices the cluster metrics into time windows and dynamically calculates the optimal placement for all microservices in the current state to balance load and reduce communication overhead.
 
 ---
 
@@ -64,4 +77,4 @@ To facilitate rapid testing and evaluation, we developed an automated shell scri
 2. Navigate to the project directory in the bash terminal.
 3. Execute the shell command:
    ```bash
-   sh run_experiments.sh
+   sh MomaShell.sh
